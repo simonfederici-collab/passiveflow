@@ -1,0 +1,76 @@
+=================================================================
+  🚀 PASSIVEFLOW — GUÍA PARA PONERLO ONLINE EN 3 PASOS
+=================================================================
+
+PASO 1: Subir a internet (elige UNO)
+─────────────────────────────────────────────────────────────────
+
+  🟢 OPCIÓN A — NETLIFY DROP (más fácil, 15 segundos)
+  ───────────────────────────────────────────────────
+  1. Abre: https://app.netlify.com/drop
+  2. Arrastra la carpeta "dist" (que está en tu proyecto)
+  3. ¡Listo! Netlify te dará una URL tipo:
+     https://randomname-123.netlify.app
+  
+  🟢 OPCIÓN B — VERCEL (lo que pediste, 2 minutos)
+  ───────────────────────────────────────────────
+  1. Crea cuenta gratis en https://vercel.com (con Google)
+  2. Click en "Add New → Project"
+  3. "Upload" → sube la carpeta "dist" comprimida en ZIP
+  4. Click "Deploy" → ¡Listo!
+  
+  🟢 OPCIÓN C — GITHUB + VERCEL (método profesional)
+  ────────────────────────────────────────────────
+  1. Sube este código a un repositorio de GitHub
+  2. En Vercel: "Import Git Repository"
+  3. Selecciona tu repo → Deploy automático
+  → Cada vez que hagas cambios, se actualiza solo.
+
+
+PASO 2: Conectar los pagos reales (para cobrar)
+─────────────────────────────────────────────────────────────────
+  1. Crea cuenta en https://stripe.com (gratis)
+  2. Ve a Payment Links → New → Elige un producto
+  3. Copia el enlace (buy.stripe.com/xxxxx)
+  4. Ábrelo en el código: src/components/StripeCheckout.tsx
+  5. Pega el enlace en la constante stripeLinks
+  6. ¡Listo! Ahora cuando alguien haga clic en "Comprar",
+     lo lleva a Stripe para pagar con tarjeta.
+
+
+PASO 3: Recibir emails de los leads
+─────────────────────────────────────────────────────────────────
+  1. Crea cuenta en https://formspree.io (plan gratis)
+  2. "New form" → ponle nombre "PassiveFlow Leads"
+  3. Copia el endpoint que te dan (formspree.io/f/xxxxx)
+  4. Ábrelo en: src/components/LeadForm.tsx
+  5. Pega el endpoint en FORMSPREE_ENDPOINT
+  6. ¡Listo! Cada lead te llegará a tu email.
+
+
+=================================================================
+  💰 ¿CUÁNTO CUESTA MANTENER ESTO?
+=================================================================
+  Hosting web ............ GRATIS (Netlify/Vercel)
+  Dominio (.com) ......... ~€10/año
+  Stripe (pagos) ......... 2.9% + 30¢ por venta (sin cuota fija)
+  Formspree (leads) ...... GRATIS hasta 50/mes
+  ─────────────────────────
+  TOTAL MENSUAL: 0€ (solo cobras comisión por venta)
+  ¡Empiezas a ganar dinero SIN INVERTIR NADA!
+
+
+=================================================================
+  📈 ¿CÓMO CONSEGUIR CLIENTES?
+=================================================================
+  ✓ Comparte en redes sociales (Instagram, TikTok, LinkedIn)
+  ✓ Crea contenido en YouTube mostrando el sistema
+  ✓ Paga anuncios en Meta Ads (desde €5/día)
+  ✓ Grupos de Facebook temáticos
+  ✓ Reddit (r/NegociosOnline, r/pasive_income)
+  ✓ SEO: escribe artículos en un blog (la web ya está optimizada)
+
+
+=================================================================
+  🆘 ¿NECESITAS AYUDA?  →  Responde a este chat
+=================================================================
